@@ -1,3 +1,22 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+body.dark-theme {
+  background: #111827;
+  color: #f9fafb;
+}
+
+mat-card {
+  border-radius: 16px;
+}
