@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.Api", "TemporalStudio.Api/TemporalStudio.Api.csproj", "{4A3D3F34-4B41-4572-8625-E97CC8A1B8C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.Runtime", "TemporalStudio.Runtime/TemporalStudio.Runtime.csproj", "{A4E77386-FBFA-495A-9A3E-A7FE54462066}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.PluginSdk", "TemporalStudio.PluginSdk/TemporalStudio.PluginSdk.csproj", "{5A6B0D38-2B73-4F3B-A11A-A6CFB5A55D02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.Domain", "TemporalStudio.Domain/TemporalStudio.Domain.csproj", "{0F1AB461-FAF1-4B4D-A468-0B73B873C440}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.Infrastructure", "TemporalStudio.Infrastructure/TemporalStudio.Infrastructure.csproj", "{8E39F6C4-976A-44D2-B1EE-4E47FD8A22A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporalStudio.Application", "TemporalStudio.Application/TemporalStudio.Application.csproj", "{56D1CDAB-1B5C-4134-BAA8-2F39A807B867}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A3D3F34-4B41-4572-8625-E97CC8A1B8C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A3D3F34-4B41-4572-8625-E97CC8A1B8C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A3D3F34-4B41-4572-8625-E97CC8A1B8C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A3D3F34-4B41-4572-8625-E97CC8A1B8C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4E77386-FBFA-495A-9A3E-A7FE54462066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4E77386-FBFA-495A-9A3E-A7FE54462066}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4E77386-FBFA-495A-9A3E-A7FE54462066}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4E77386-FBFA-495A-9A3E-A7FE54462066}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A6B0D38-2B73-4F3B-A11A-A6CFB5A55D02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A6B0D38-2B73-4F3B-A11A-A6CFB5A55D02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A6B0D38-2B73-4F3B-A11A-A6CFB5A55D02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A6B0D38-2B73-4F3B-A11A-A6CFB5A55D02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F1AB461-FAF1-4B4D-A468-0B73B873C440}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F1AB461-FAF1-4B4D-A468-0B73B873C440}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F1AB461-FAF1-4B4D-A468-0B73B873C440}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F1AB461-FAF1-4B4D-A468-0B73B873C440}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E39F6C4-976A-44D2-B1EE-4E47FD8A22A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E39F6C4-976A-44D2-B1EE-4E47FD8A22A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E39F6C4-976A-44D2-B1EE-4E47FD8A22A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E39F6C4-976A-44D2-B1EE-4E47FD8A22A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56D1CDAB-1B5C-4134-BAA8-2F39A807B867}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56D1CDAB-1B5C-4134-BAA8-2F39A807B867}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56D1CDAB-1B5C-4134-BAA8-2F39A807B867}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56D1CDAB-1B5C-4134-BAA8-2F39A807B867}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
